@@ -11,8 +11,7 @@
 featured-image: psychiana021
 featured-image-alt-text: # add alt text if using url for featured-image (objectid will be automatic from metadata)
 # optional: add extra padding above collection title for a larger image feature. 
-home-title-y-padding: 10em # the margin from the top your title portion will appear.
-# optional: change position of background image, center, top, bottom
+home-title-y-padding: 20em 
 home-banner-image-position: bottom
 
 
