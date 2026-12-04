@@ -18,22 +18,10 @@ padding: 6em
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-## About CollectionBuilder CSV
+## About Psychiana
 
-This demo collection features items from the University of Idaho Library's [Digital Collections](https://www.lib.uidaho.edu/digital/), and is build using [CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv).
+Psychiana, religious movement that emphasized spiritual healing, prosperity, and physical and material happiness, founded in 1929 by Frank B. Robinson (1886–1948), a pharmacist of Moscow, Idaho. The son of an English Baptist minister, Robinson studied in a Canadian Bible school but later rejected organized religion. He was subsequently influenced by the New Thought movement and experienced religious conversion. This convinced him that he must share his new religious insights with others.
 
-CollectionBuilder-CSV is a "Stand Alone" template for creating digital collection and exhibit websites using Jekyll, given:
+In his series of Psychiana Lessons and books, including Your God-Power (1943), Robinson emphasized the availability of the power of God to all. He was called the “mail-order prophet” because he advertised his movement in newspapers and periodicals, over the radio, and by direct mail. About one million copies of his publications were purchased as a result of his persuasive advertising campaign.
 
-- a CSV of collection metadata
-- a folder of images, PDFs, audio, or video files
-
-Driven by your collection metadata, the template generates engaging visualizations to browse and explore your objects.
-The resulting static site can be hosted on any basic web server.
-
-[CollectionBuilder](https://github.com/CollectionBuilder/) is an set of open source tools for creating digital collection and exhibit websites that are driven by metadata and powered by modern static web technology.
-See [CB Docs](https://collectionbuilder.github.io/cb-docs/) for detailed information.
-
-{% include feature/image.html objectid="demo_001" width="75" %} 
-
-<!-- IMPORTANT!!! DELETE this comment and the include below when you are finished editing this page for your collection. The include below introduces about page features. They will show up on your collection's about page until you delete it.  -->
-{% include cb/about_the_about.md %} 
+Robinson incorporated the Psychiana movement and called himself the archbishop of Psychiana. Eventually he had a staff of about 100 people in Moscow, Idaho, that helped him run his organization. He rejected, however, the formation of local groups. After Robinson’s death in 1948, his son headed the organization for a time, but the movement had been so dominated by the elder Robinson that it lost vitality and eventually died out.
