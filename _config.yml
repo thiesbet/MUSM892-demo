@@ -18,18 +18,18 @@ source-code: https://github.com/CollectionBuilder/collectionbuilder-csv
 # SITE SETTINGS
 #
 # title of site appears in banner
-title: Psychiana - The Original "Text" Messenger
+title: Psychiana and the Mail-Order Prophet
 # tagline, a short phrase that will appear throughout the site in the top banner
 tagline: An Exercise in Using GitHub
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "CollectionBuilder-CSV is a template for creating digital collection exhibits using static web technology."
+description: "Psychiana was a religious movement founded in 1929 by Frank B. Robinson (1886–1948), a pharmacist from Moscow, Idaho. It emphasized spiritual healing, prosperity, and physical and material happiness. In his series of Psychiana Lessons and books, Robinson emphasized the availability of the power of God to all. He was called the “mail-order prophet” because he advertised his movement in newspapers and periodicals, over the radio, and by direct mail. About one million copies of his publications were purchased as a result of his persuasive advertising campaign."
 # keywords, a short list of subjects describing the collection, separated by semicolon, to appear in rich markup
 keywords: idaho; history; inland northwest
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
 author: Bethany Thies
 
-##########
+#########
 # COLLECTION SETTINGS
 #
 # Set the metadata for your collection (the name of the CSV file in your _data directory that describes the objects in your collection) 
