@@ -1,9 +1,8 @@
 ---
 # generate time-focused json data suitable for TimelineJS, https://timeline.knightlab.com/docs/json-format.html
-# includes all items in metadata that have a "date" field filled.
-# to just feature parent objects of compound objects, you will want to change the where_exp below to "where_exp: 'item','item.parentid == nil'"
+# includes all items in metadata that have a "date" field filled and timeline == "yes".
 ---
-{%- assign items = site.data[site.metadata] | where_exp: 'item', 'item.timeline == "yes"'| where_exp: 'item','item.objectid' | where_exp: 'item', 'item.date' -%}
+{%- assign items = site.data[site.metadata] | where_exp: 'item', 'item.timeline == "yes"' | where_exp: 'item','item.objectid' | where_exp: 'item', 'item.date' -%}
 {
     "title": {
         "media": {
@@ -15,7 +14,8 @@
         "text": {
           "headline": {{ site.title | append: ' Timeline' | jsonify }},
           "text": {{ site.description | jsonify }}
-        }{% if item.timeline == "yes" %},
+        }
+    },
     "events": [
       {% for item in items %}{
         "media": {
@@ -38,3 +38,4 @@
       }{% unless forloop.last %},{% endunless %}{% endfor %}
     ]
 }
+Use code with c
