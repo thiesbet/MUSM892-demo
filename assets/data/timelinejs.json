@@ -15,8 +15,7 @@
         "text": {
           "headline": {{ site.title | append: ' Timeline' | jsonify }},
           "text": {{ site.description | jsonify }}
-        }
-    },
+        }{% if item.timeline == "yes" %},
     "events": [
       {% for item in items %}{
         "media": {
