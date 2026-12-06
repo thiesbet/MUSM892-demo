@@ -1,7 +1,7 @@
 color_class,color
 primary, #226194
 secondary,
-success,
+success, #226194
 info,
 warning,
 danger,
