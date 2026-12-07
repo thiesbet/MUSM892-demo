@@ -7,3 +7,9 @@
 #home-title-box p {
     font-size: 1.75rem !important;
 }
+/* Hide the dark title overlay box on the About page featured image */
+.about-banner .bg-dark,
+.about-banner .p-3,
+.about-banner .p-4 {
+  display: none !important;
+}
