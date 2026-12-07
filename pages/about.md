@@ -9,7 +9,7 @@ about-featured-image: https://www.lib.uidaho.edu/collectionbuilder/demo-objects/
 # set background-position for featured image, "center", "top", "bottom"
 position: top
 # major heading to display over featured image
-heading: About the Collection
+heading:
 # paragraph text below heading in featured image
 sub-heading: 
 # additional padding added to the feature to increase size. Give value in em or px, e.g. "5em".
