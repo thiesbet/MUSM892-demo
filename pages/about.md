@@ -5,7 +5,7 @@ permalink: /about.html
 # include CollectionBuilder info at bottom
 credits: true
 # featured-image value can be one objectid for a photo object in this collection, a relative path to an image in this project, or a full url to any image. If left blank, no featured image will appear at top of About page.
-about-featured-image: (https://www.lib.uidaho.edu/collectionbuilder/demo-objects/small/mg101_b7_f23_039_sm.jpg)
+about-featured-image: https://www.lib.uidaho.edu/collectionbuilder/demo-objects/small/mg101_b7_f23_039_sm.jpg
 # set background-position for featured image, "center", "top", "bottom"
 position: top
 # major heading to display over featured image
